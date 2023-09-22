@@ -1,0 +1,19 @@
+Are you planning on updating your swimwear collection this summer? Currently, sustainable clothing is in trend and considered the best option because they are not only better for the environment but also comes with numerous benefits to the wearer. Econess is home to brands that have chosen ethical and eco-friendly manufacturers, who respect and care as much for the planet as for humans. 
+
+Check out the best Eco-Friendly Beachwear at Econess. You will be pleasantly surprised by the collection of selected designers and brands that deeply desire to protect our natural world and be the best possible versions of themselves when it comes to production, environment, and social. 
+
+[Sustainable swimwear](https://econess.store/collections/beachwear) is created from eco-friendly materials and produced using ethical and responsible manufacturing practices. This means that you can enjoy your new swimsuit while also doing your part to reduce your carbon footprint and support ethical fashion. At Econess the [sustainable beachwear](https://econess.store/collections/beachwear) collection includes natural alternatives to conventional swimsuits such as in Seaqual, and recycled fabric options like econyl or recycled polyamide. 
+
+The goal of team Econess states, “Our goal is to influence as many people as possible in making better shopping decisions to preserve our Earth for future generations.”
+
+Preserving our oceans has become a paramount concern, with many eco beachwear brands leading the way in sustainable fashion. These forward-thinking brands are making a significant difference by crafting their products from recycled plastic bottles collected from ocean waste. By transforming this discarded plastic into stylish and eco-friendly beachwear, they not only reduce the environmental burden of plastic pollution but also promote the importance of responsible consumption. This innovative approach showcases a commitment to protecting marine ecosystems and raises awareness about the urgent need to safeguard our oceans for future generations. Through their actions, these brands are sending a powerful message that sustainable choices can make a lasting impact on the health of our planet.
+
+Now more than ever, as people are becoming aware of the impact of their consumer choices on the environment Sustainable Swimwear is the right choice to consider. Eco-friendly swimwear is beneficial to your health as it is naturally produced from natural materials and free of harsh chemicals. Thus it minimizes the chances of toxins and chemicals touching your skin, leading to minimum allergic reactions and skin irritations.
+
+Did you know that [Eco-Friendly Beachwear](https://econess.store/collections/beachwear) is capable of providing the wearer protection from harmful UV rays? Indeed Sustainable swimwear is often tightly woven, providing an extra layer of protection from harmful UV rays which further help to reduce the risk of skin cancer and premature aging caused by exposure to the sun. In addition, sustainable clothing from Econess ensures breathability and durability to its patrons.  
+
+In addition to using environmentally friendly materials, Econess sustainable swimwear brands also prioritize ethical production practices and are engaged in fair production conditions and being as transparent and local as possible.
+
+About Econess:
+
+Econess is retail platforms where people can find top products that match their needs without harming the place we all call home, our Planet Earth. As a home to Sustainable fashion products and organic cosmetics, Econess is a place where you can shop for affordable wear to premium wear and, top-quality products with true values. Econess founder, Daniela Christiansson, is an ambassador for 4Ocean.
